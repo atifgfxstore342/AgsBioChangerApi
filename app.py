@@ -1,6 +1,6 @@
 # [MARK: RENDER FLASK API] — Credit: AGS COMMUNITY | Packet: ags_atif
 import os
-from AgsBioChangerApi_2 import BIO_TEXT, run_single_account_bio
+from AgsBioChangerApi import BIO_TEXT, run_single_account_bio
 from flask import Flask, request, jsonify
 
 from AgsBioChangerApi import BIO_TEXT, run_single_account_bio
