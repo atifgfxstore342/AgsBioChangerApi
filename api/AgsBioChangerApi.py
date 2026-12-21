@@ -1127,7 +1127,17 @@ class handler(BaseHTTPRequestHandler):
         self._send_json(200, {"ok": True})
 
     def do_GET(self):
-        qs = parse_qs(urlparse(self.path).query)
+        parsed = urlparse(self.path)
+        if parsed.path in ("", "/"):
+            self._send_json(200, {
+                "ok": True,
+                "service": "AGS BIO CHANGER API",
+                "endpoint": "/api/AgsBioChangerApi",
+                "credit": "AGS COMMUNITY",
+                "packet_credit": "ags_atif",
+            })
+            return
+        qs = parse_qs(parsed.query)
         uid = (qs.get("uid") or [""])[0].strip()
         password = (qs.get("password") or [""])[0]
         bio = (qs.get("bio") or [BIO_TEXT])[0]
