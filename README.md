@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:1D4ED8,100:00E5FF&height=210&section=header&text=AGS%20BIO%20CHANGER%20API&fontSize=44&fontColor=FFFFFF&fontAlignY=35&desc=BD%20%26%20IND%20Safe%20Bio%20Changer%20%E2%80%A2%20Vercel%20Serverless%20Edition&descAlignY=60&descSize=16" width="100%" alt="AGS Bio Changer API Banner"/>
+<img src="./assets/banner.png" width="100%" alt="AGS Bio Changer API Banner"/>
 
 <br/>
 
